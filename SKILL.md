@@ -1,6 +1,6 @@
 ---
 name: dev-shah-voice
-description: Dev Shah's base voice for copy with no channel skill of its own (landing pages, marketing copy, carousel text, cold outreach). Use for "write like Dev", "Dev's voice", "in my voice", "make this more Dev", "punch up the hook", "who would bounce". Not for LinkedIn (/linkedin-post), X (/x-post), Instagram (/ig-script), the newsletter (/still-searching) or email replies (/email-draft). Drafts only, never sends or posts.
+description: "Dev Shah's base voice for copy with no channel skill of its own: landing pages, marketing copy, carousel text, cold outreach. Not for LinkedIn posts, which never load it (/linkedin-post). Drafts only, never sends or posts."
 ---
 
 # Dev Shah Voice
